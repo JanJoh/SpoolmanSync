@@ -5,6 +5,16 @@ All notable changes to SpoolmanSync will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.1-jj.4] - 2026-12-22
+
+### Security
+
+- Force `mysql2` to 3.25.0 or later (now 3.27.0) with an npm override. It only
+  comes in through `prisma` 7.10.1, which pins 3.24.4, vulnerable to SQL
+  injection under the server's `NO_BACKSLASH_ESCAPES` SQL mode.
+- Force `effect` to 3.22.x for its ReDoS fix.
+- Bump `minimatch` to 11.0.10 and `cross-spawn` to 7.1.2.
+
 ## [2.1.1-jj.3] - 2026-11-17
 
 ### Added (fork-only)
